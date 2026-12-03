@@ -1517,3 +1517,30 @@ la pantalla: clásicas, especiales y las arrolladas por porción ($4.700 todas).
   crédito connectHUB queda antes del pie (como en `index.html`) y no en el
   `<head>`, donde lo había puesto a mano la sesión del 17/11. Anda igual.
 
+## Precios nuevos: cafetería, empanadas, tartas y tortas (03/12/2026)
+
+Misma tanda que las pizzas: fotos de la pantalla del sistema, rubros 02, 03,
+04 y 05. Se actualizaron 60 productos, todos con su código:
+
+- **02-empanadas**: comunes $3.200 (45-48, 146, 147); atún y atún de vigilia
+  $4.800 (139, 149); docenas $38.400 (170-173). En el mismo rubro están
+  tarteleta, tarteleta de albahaca, fatay y los seis zepelines: todos $4.800
+  (49-51, 161, 501-506; "ZEPELLIN VARIOS" es el zepelín variado).
+- **03-tartas**: entera, media y porción de las ocho (52-72, 150, 162, 163).
+- **04-cafetería**: los 14 productos (73-78, 105, 123, 128, 140-143, 148).
+  La "Medialuna" de la carta es el código 77 MEDIALUNA CHICA, $1.200 c/u.
+- **05-tortas**: porciones con código propio (800-807 y 82 selva negra).
+  Pistacho Dubai y María Renée no tienen código: se cobran con `PORC TORTA
+  ESP` (808, $10.200), igual que en septiembre. Ricota y pasta frola por
+  porción (84, 85) y enteras (79, 80); torta especial entera (81) $89.000.
+- **Torta entera $85.000 (antes $72.000) — CONFIRMAR.** Los $72.000 que dijo el
+  dueño el 30/09 coincidían con el código 83 `TARTA GRANDE`, que hoy está en
+  $85.000. Se cargó así; que el dueño confirme que la entera de las tortas por
+  porción sale eso.
+- No se cargan: 83 TARTA GRANDE como producto aparte (el dueño la sacó el
+  30/09), 86 PORCION TORTA y 808 (códigos genéricos), 809 ROSCA PASCUA (de
+  temporada).
+- Fainá (09), postres de heladera (06), bebidas (07, 08), sándwiches y
+  calentitos (11) y promociones (10) **no venían en estas fotos**: siguen con
+  los precios anteriores.
+
