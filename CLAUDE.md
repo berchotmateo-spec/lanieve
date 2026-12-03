@@ -1544,3 +1544,30 @@ Misma tanda que las pizzas: fotos de la pantalla del sistema, rubros 02, 03,
   calentitos (11) y promociones (10) **no venían en estas fotos**: siguen con
   los precios anteriores.
 
+## Precios nuevos: postres, bebidas, fainá y calentitos (03/12/2026)
+
+Tercera tanda de pantallas del sistema: rubros 06, 07, 08, 09 y 11. Cambiaron
+35 productos (los dos sándwiches siguen en $6.000 y $6.500).
+
+- **06-postres** (87, 89-92): mousse $4.300, tiramisú $5.100, flan $4.300,
+  budín $5.100, adicional de dulce de leche o crema $1.500.
+- **07-gaseosas**: latas y 350 cc $4.000 (93, 156); 1,5 L $7.800 (94); agua
+  chica $4.000 (95); agua saborizada ½ L $4.000 (157). La **agua saborizada de
+  1,5 L** no tiene código propio: se le aplicó $7.800, la regla de la gaseosa
+  de 1,5 L que dio el dueño el 21/10 ("gaseosa litro y medio" incluía la H2OH!).
+- **08-cervezas**: lata 500 cc $4.700 (98), litro Quilmes o Brahma $8.500 (97),
+  Stella litro $12.500 (154), **Stella lata $7.000 (158) y negra lata $6.500
+  (164)**. Ojo: el 21/10 Mateo había dicho que todas las latas salían igual
+  ($4.000), pero hoy el sistema las cobra distinto. Se siguió al sistema, que
+  es lo que manda. `CERVEZ STOUT/BO` (100, $8.900) sigue sin cargarse: no se
+  sabe el formato. `CERVEZA PORRON` está en $0.
+- **09-fainá** (14, 29, 44, 153, 203-205): común $2.400, verdeo $2.600,
+  cebolla y muzzarella $2.900 (CEYQ), rellena, roquefort y especial $3.000,
+  media fainá $9.600.
+- **11-sándwiches**: calentito de jamón y queso (121) y fugazzín (122) $6.200,
+  medialuna gigante $7.000 (124), matambre $7.500 (151), carne $9.300 (338),
+  panceta $8.900 (345). `CALENTITO SAB` (131, $5.900) sigue sin cargarse.
+- **Falta**: 10-promociones (Mateo dijo "promos" pero la quinta foto era el
+  rubro 11) y los agregados de la pizza (doble muzzarella, morrón/huevo/jamón,
+  aceitunas), que siguen con el precio de septiembre.
+
