@@ -1488,3 +1488,32 @@ Tres fotos necesitaron silueta a mano, medida sobre el original con grilla
 ## Crédito del pie
 
 - 17/11/2026 — Crédito del pie pasado a "Diseñado por connectHUB" con botón al Instagram de la consultora (https://www.instagram.com/connect.hub.consultora/). Pedido de Mateo: vale para todas las webs.
+
+## Precios nuevos de pizzas (03/12/2026)
+
+Mateo mandó fotos de la pantalla del sistema del local, rubro 01-pizzas
+(códigos 1 a 811). Se cargaron los 35 productos de la pestaña Pizzas tal cual
+la pantalla: clásicas, especiales y las arrolladas por porción ($4.700 todas).
+
+- **La cuenta de mitad y octavo ya no cierra en todas.** En las baratas el
+  local redondeó la entera para abajo: muzzarella $18.800 entera, $9.600 media,
+  $2.400 porción (lo mismo fugazza, canchera y las de $23.500). Se respetó la
+  pantalla: es lo que cobra el sistema. No "corregir" a la mitad exacta.
+- **Pizza arrollada especial**: el sistema hoy trae solo la entera (176,
+  $37.600) y ningún código de porción. Se sacó la porción de la carta (antes
+  $4.000) en vez de dejar un precio viejo. **Preguntar** si se sigue vendiendo
+  por porción y a cuánto.
+- **Nueva: Fugazzetta cuatro quesos** (810 entera $37.600, 811 porción $4.700,
+  sin media en el sistema). "FUGA" es fugazzetta en todos los códigos del
+  sistema (FUGA PANCETA, FUGA ROQUEF, FUGA PEPPER). **Que el dueño confirme el
+  nombre.**
+- `POLBLAPROVO` sigue en el sistema (518-520, ahora $37.600 / $18.800 /
+  $4.700) y sigue sin cargarse hasta saber cómo se llama.
+- Las **promos no se tocaron**: no venían en estas fotos (son el rubro 10).
+  Con la muzza a $18.800, la Promo 1 a $22.000 con dos gaseosas puede haber
+  cambiado: pedirle a Mateo la pantalla del rubro 10.
+- `docs/` se regenera en la sesión remota con un port a Python de
+  `hacer-publicar.ps1`. Única diferencia con lo que había: el `<style>` del
+  crédito connectHUB queda antes del pie (como en `index.html`) y no en el
+  `<head>`, donde lo había puesto a mano la sesión del 17/11. Anda igual.
+
