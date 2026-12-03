@@ -1571,3 +1571,14 @@ Tercera tanda de pantallas del sistema: rubros 06, 07, 08, 09 y 11. Cambiaron
   rubro 11) y los agregados de la pizza (doble muzzarella, morrón/huevo/jamón,
   aceitunas), que siguen con el precio de septiembre.
 
+## Precios nuevos: súper promos para llevar (03/12/2026)
+
+Rubro 12 "promos para llevar" del sistema: las nueve súper promos del
+pizarrón, códigos 901 a 909 (117, 118 y 119 repiten las tres primeras, como en
+septiembre). Súper promo 1 $52.000, 2 $54.000, 3 $57.000, 4 $64.000,
+5 $39.000, 6 $61.000, 7 $39.000, 8 $47.500, 9 $42.500.
+
+**Sigue faltando el rubro 10 "promociones"**: las seis individuales ($6.700) y
+las Promo 1 a 6 con bebida ($22.000 a $32.000) tienen el precio de septiembre.
+También faltan los agregados de la pizza (rubro 14, extras).
+
